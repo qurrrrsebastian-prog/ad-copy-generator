@@ -29,5 +29,5 @@ streamlit run app.py
 - Template Indonesia-specific untuk jasa B2B property
 
 ## 👤 Author
-[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit) — Founder & CEO @AVA.Group
+[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit)
 [GitHub](https://github.com/qurrrrsebastian-prog)

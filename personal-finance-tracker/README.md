@@ -53,5 +53,5 @@ python -m data.seeder
 - SQLite cukup untuk personal finance < 10,000 transaksi
 
 ## 👤 Author
-[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit) — Founder & CEO @AVA.Group
+[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit)
 [GitHub](https://github.com/qurrrrsebastian-prog)

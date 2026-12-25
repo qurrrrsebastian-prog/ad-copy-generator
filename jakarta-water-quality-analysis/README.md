@@ -31,5 +31,5 @@ jupyter notebook notebook.ipynb
 - Dissolved oxygen & temperature: korelasi negatif -0.65
 
 ## 👤 Author
-[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit) — Founder & CEO @AVA.Group
+[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit)
 [GitHub](https://github.com/qurrrrsebastian-prog)

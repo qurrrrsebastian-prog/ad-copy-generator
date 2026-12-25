@@ -54,5 +54,5 @@ streamlit run app.py
 - **Lost**: kampanye win-back atau lepas dengan biaya rendah
 
 ## 👤 Author
-[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit) — Founder & CEO @AVA.Group
+[Avatar Putra Sigit](https://linkedin.com/in/avatarputrasigit)
 [GitHub](https://github.com/qurrrrsebastian-prog)
